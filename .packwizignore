@@ -1,0 +1,5 @@
+# Repo housekeeping - must NOT be shipped to player clients.
+# packwiz indexes every file in the pack tree, so anything listed here is
+# kept out of index.toml and therefore never installed into .minecraft.
+.github/
+README.md

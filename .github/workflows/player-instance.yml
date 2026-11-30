@@ -1,0 +1,91 @@
+name: Player instance zip
+
+# Builds a preconfigured Prism/MultiMC instance and publishes it as a release
+# asset so players can install with one step:
+#   Prism Launcher -> Add Instance -> Import from zip -> paste the asset URL.
+#
+# The zip is tiny: it contains only instance.cfg, mmc-pack.json, an icon and the
+# packwiz bootstrap jar. Mods are NOT baked in - packwiz-installer downloads
+# them (and keeps them updated) on every launch via the pre-launch command.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'pack.toml'
+      - '.github/workflows/player-instance.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble instance
+        run: |
+          set -euo pipefail
+          BOOTSTRAP_URL="https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
+          PACK_URL="https://meows3s.github.io/mo-craft-modpack/pack.toml"
+
+          rm -rf build
+          mkdir -p build/.minecraft
+
+          # MultiMC/Prism instance.cfg. Its INIFile::escape() only escapes
+          # \n \t \ and # - double quotes pass through verbatim, so the
+          # pre-launch command goes in exactly as the UI would store it.
+          printf '%s\n' \
+            'InstanceType=OneSix' \
+            'name=mo-craft' \
+            'iconKey=default' \
+            'OverrideCommands=true' \
+            "PreLaunchCommand=\"\$INST_JAVA\" -jar packwiz-installer-bootstrap.jar ${PACK_URL}" \
+            'OverrideMemory=true' \
+            'MinMemAlloc=4096' \
+            'MaxMemAlloc=8192' \
+            'OverrideJavaArgs=false' \
+            > build/instance.cfg
+
+          printf '%s\n' \
+            '{' \
+            '    "formatVersion": 1,' \
+            '    "components": [' \
+            '        { "important": true, "uid": "net.minecraft", "version": "1.21.1" },' \
+            '        { "uid": "net.neoforged", "version": "21.1.268" }' \
+            '    ]' \
+            '}' \
+            > build/mmc-pack.json
+
+          curl -sSL -o build/.minecraft/packwiz-installer-bootstrap.jar "$BOOTSTRAP_URL"
+          test -s build/.minecraft/packwiz-installer-bootstrap.jar
+
+          if [ -f .github/instance-icon.png ]; then
+            cp .github/instance-icon.png build/icon.png
+          fi
+
+          ( cd build && zip -rq ../mo-craft-instance.zip . )
+          echo "--- zip contents ---"
+          unzip -l mo-craft-instance.zip
+          echo "--- instance.cfg ---"
+          cat build/instance.cfg
+          echo "--- mmc-pack.json ---"
+          cat build/mmc-pack.json
+
+      - name: Publish release asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: player-instance
+          name: mo-craft player instance
+          body: |
+            Preconfigured Prism Launcher instance for the **mo-craft** server.
+
+            **Install:** Prism Launcher -> Add Instance -> Import from zip, then paste:
+
+            https://github.com/Meows3s/mo-craft-modpack/releases/download/player-instance/mo-craft-instance.zip
+
+            Minecraft 1.21.1 / NeoForge 21.1.268. Mods download automatically on
+            first launch and stay up to date via packwiz.
+          files: mo-craft-instance.zip
