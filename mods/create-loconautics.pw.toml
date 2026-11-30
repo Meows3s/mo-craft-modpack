@@ -1,0 +1,8 @@
+name = "Create: Loconautics"
+filename = "loconautics-0.1.4BETA.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9821/427/loconautics-0.1.4BETA.jar"
+hash-format = "sha256"
+hash = "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
