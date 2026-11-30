@@ -1,13 +1,13 @@
 name = "Block Variants - Biomes O' Plenty"
-filename = "block_variants_bop-1.21.1-1.0.0.jar"
+filename = "block_variants_bop-1.21.1-1.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KOd7pM7X/versions/cZKdaDlC/block_variants_bop-1.21.1-1.0.0.jar"
+url = "https://cdn.modrinth.com/data/KOd7pM7X/versions/5i7xPP4X/block_variants_bop-1.21.1-1.0.3.jar"
 hash-format = "sha512"
-hash = "cbd602ed1b02dc7f18ff4dddffb567a8922d5013a5de10876c6ce18b1ea43111374f6ba8249e03acd3ca7f35363f5e291037533503fac1d73b1ebadb0594faba"
+hash = "5f93a0871dc52b6138bc0816139b2c9e30b490ef2db33719f36af4c3b3c060e40adc17284eb7065cd184677b74fa03d96ad7eb0c5fa2d3fd96e590e20e7895ac"
 
 [update]
 [update.modrinth]
 mod-id = "KOd7pM7X"
-version = "cZKdaDlC"
+version = "5i7xPP4X"

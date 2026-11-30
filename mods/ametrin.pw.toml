@@ -1,13 +1,13 @@
 name = "Ametrin API"
-filename = "ametrin-1.21.1-0.2.4.jar"
+filename = "ametrin-1.21.1-1.2.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/MDff90bf/versions/TxTpf20M/ametrin-1.21.1-0.2.4.jar"
+url = "https://cdn.modrinth.com/data/MDff90bf/versions/NmNgA0OX/ametrin-1.21.1-1.2.3.jar"
 hash-format = "sha512"
-hash = "5b32a41baeafb0e1a95ebf2009af22637a415c5bb451cd87fd5e307b967517d09cb7bcc51eacd7fdb0a0763d6b5957e7c084fa5df8d8663c1b574655f6d8bf59"
+hash = "c583657ff5ab2124d341f832b541c80b4ccb314c4d87f266b4c1a031a264772b2f02d2c5a4703b641b76ee75926d3c570b6193e5d78f72dff10ab819675abae9"
 
 [update]
 [update.modrinth]
 mod-id = "MDff90bf"
-version = "TxTpf20M"
+version = "NmNgA0OX"

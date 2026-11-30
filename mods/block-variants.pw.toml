@@ -1,13 +1,13 @@
 name = "Block Variants"
-filename = "block_variants-1.21.1-6.1.1.jar"
+filename = "block_variants-1.21.1-6.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/mjzL9n6c/versions/VAq8p7U5/block_variants-1.21.1-6.1.1.jar"
+url = "https://cdn.modrinth.com/data/mjzL9n6c/versions/FoEC4xbN/block_variants-1.21.1-6.1.2.jar"
 hash-format = "sha512"
-hash = "172b07def52355529379beab4124d63c10616c875b27a22158827715c69f630cead9ab1b70f7b92d3f11d63892f7c4513fa4a7994d1d984aaad6985092a3eac3"
+hash = "c38dc1b731bdaf7c1990d82acaa81f74766da5479c7d4de9237f85060bd5b6146603b4ea7b88a73fe0ce89d22e11aeaf97921295f6d14b5d110f19c88ebc54fb"
 
 [update]
 [update.modrinth]
 mod-id = "mjzL9n6c"
-version = "VAq8p7U5"
+version = "FoEC4xbN"
