@@ -81,6 +81,16 @@ hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
 metafile = true
 
 [[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "c9a4c5929341af6f88616f13151b3efdc44eb868db7d9c01ba5300ef96d9b8a3"
+metafile = true
+
+[[files]]
+file = "mods/create-lightworks.pw.toml"
+hash = "3f66ca6044cdb16ca7e43eec8cd649c1eaf933bae89b73d9399fd348eb7e04cc"
+metafile = true
+
+[[files]]
 file = "mods/create-loconautics.pw.toml"
 hash = "222df8a563a6fc69d4ce538829cb012172e6bff43e37f125cd823a56e49c1b03"
 metafile = true
@@ -88,6 +98,11 @@ metafile = true
 [[files]]
 file = "mods/create-mobile-packages.pw.toml"
 hash = "f341b8307a3a9efd08d777fb4e572351ca0dac96a280efbd6ecb0e838420f905"
+metafile = true
+
+[[files]]
+file = "mods/create-propulsion-simulated.pw.toml"
+hash = "50276a346ef873e29358c451a9d5cfc966c25b10ec8d9a39795c597aa5007549"
 metafile = true
 
 [[files]]

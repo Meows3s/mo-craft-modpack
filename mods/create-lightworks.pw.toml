@@ -1,0 +1,8 @@
+name = "Create: Lightworks"
+filename = "createlightworks-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9830/455/createlightworks-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "5af04ec42fb48ae68a960d41155270d4e66fe5b5e1578eb2f14d2e71122f7616"
