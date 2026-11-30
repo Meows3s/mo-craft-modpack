@@ -1,0 +1,13 @@
+name = "Create: Proximity"
+filename = "createproximity-neoforge-2.0.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xUAwyqU0/versions/ZroFLPi3/createproximity-neoforge-2.0.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "2d524dc533c2a3590f8d34797fc12f973f190248ee44f37341dc84144538d69b4152a67f08956aef0c70396d932bfc52795fba7b3b66298f9b196ee55588fcf4"
+
+[update]
+[update.modrinth]
+mod-id = "xUAwyqU0"
+version = "ZroFLPi3"
