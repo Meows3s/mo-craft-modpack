@@ -236,11 +236,6 @@ hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
 metafile = true
 
 [[files]]
-file = "mods/worldedit.pw.toml"
-hash = "de999f6cc4c2f344e324b4f331fa9767844c31463c6e8066fcd67b613338ab8c"
-metafile = true
-
-[[files]]
 file = "mods/wthit.pw.toml"
 hash = "995827aa7380f7344b66e7d417b15320502bb39107719faa1a49ec1dfc0962d6"
 metafile = true
