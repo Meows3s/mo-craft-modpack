@@ -86,6 +86,11 @@ hash = "c9a4c5929341af6f88616f13151b3efdc44eb868db7d9c01ba5300ef96d9b8a3"
 metafile = true
 
 [[files]]
+file = "mods/create-jetpack.pw.toml"
+hash = "157b009cd9b2a7f55f2b7d0abdc2f9f7d49eade208a786c71cc6d2f8430bba4a"
+metafile = true
+
+[[files]]
 file = "mods/create-lightworks.pw.toml"
 hash = "3f66ca6044cdb16ca7e43eec8cd649c1eaf933bae89b73d9399fd348eb7e04cc"
 metafile = true
@@ -168,6 +173,11 @@ metafile = true
 [[files]]
 file = "mods/keep-some-modded-inventory.pw.toml"
 hash = "98c560f4c02b08afc0f2eaf25f3be946ef2ee39de876d1140ef41d44b64dc8a8"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
