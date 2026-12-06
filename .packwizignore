@@ -3,3 +3,4 @@
 # kept out of index.toml and therefore never installed into .minecraft.
 .github/
 README.md
+docs/

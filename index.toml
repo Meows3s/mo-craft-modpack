@@ -236,11 +236,6 @@ hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
 metafile = true
 
 [[files]]
-file = "mods/sky-archipelago.pw.toml"
-hash = "4cd742ca570b426f60fd55445b152e0e79ed3002d8eba832b4b4e416c7b68a25"
-metafile = true
-
-[[files]]
 file = "mods/sodium.pw.toml"
 hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
