@@ -116,11 +116,6 @@ hash = "9b5fe0ca38315fe878004e1f14818c2b26a1233b03a067b292efd02a007e94ae"
 metafile = true
 
 [[files]]
-file = "mods/create-teleporters.pw.toml"
-hash = "b27db5da7690090450706eadf1d9803e0f1f6447aaea1a647cc805479454e19a"
-metafile = true
-
-[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
