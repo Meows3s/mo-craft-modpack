@@ -86,8 +86,7 @@ Inventory` · `Ametrin API` · `Architectury API` · `Athena` · `bad packets` �
 Some changes have been made to encourage use of Create content. Here are the biggest differences from vanilla:
 
 - **The Nether is 1:1.** Portals no longer give you an 8× distance shortcut.
-- **Elytra can't be boosted with fireworks.** Removing the elytra entirely felt too severe, so they have been nerfed instead. You can still glide, but you can't use rockets to keep flying (make an airship or use a jetpack)
-- Speaking of, **the jetpack** is intended to replace scaffolding when building. You can use it to hover and fly around slowly. It needs to be filled with compressed air to function.
+- **The jetpack** is intended to replace scaffolding when building. You can use it to hover and fly around slowly. It needs to be filled with compressed air to function.
 
 ## Troubleshooting
 - **Mods didn't update / something's missing**: just relaunch. The bootstrap re-reads `pack.toml` every
