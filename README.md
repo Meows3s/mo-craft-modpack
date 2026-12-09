@@ -72,8 +72,7 @@ Horizons` (long-distance terrain) · `FerriteCore`
 
 **Maps and information**
 
-`Xaero's World Map` (+ `MapSyncer`) · `Just Enough Items (JEI)` · `WTHIT` (what am I looking at) ·
-`Chunky` (pre-generation)
+`Xaero's World Map` (+ `MapSyncer`) · `Just Enough Items (JEI)` · `WTHIT` (what am I looking at)
 
 **Tech, utility and QOL**
 
