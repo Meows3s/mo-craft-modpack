@@ -206,6 +206,11 @@ hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
 
 [[files]]
+file = "mods/modernfix.pw.toml"
+hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+metafile = true
+
+[[files]]
 file = "mods/open-parties-and-claims.pw.toml"
 hash = "a4aeeafd790acf92d91b48c7c3518b6c76100ecebc1e23e8be6dc051a3a29c32"
 metafile = true
