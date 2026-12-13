@@ -51,6 +51,11 @@ hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
 metafile = true
 
 [[files]]
+file = "mods/create-6-0-10-obb-collision-npe-fix.pw.toml"
+hash = "463a0a24229ad29685419bc601e346100b791b37abbd1fb0208d4a1e215774e4"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-automated-logistics.pw.toml"
 hash = "39c088076ac598ef07bb287d525160504cb3f6aad61931a45beecd7cf4d9b7c2"
 metafile = true

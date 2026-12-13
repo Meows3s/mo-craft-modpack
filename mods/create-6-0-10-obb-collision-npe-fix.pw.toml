@@ -1,0 +1,15 @@
+name = "create-6.0.10-obb-collision-npe-fix"
+filename = "create-collision-fix-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/AleKsanDerXs/create-6.0.10-obb-collision-npe-fix/releases/download/v1.1.0/create-collision-fix-1.21.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "c3f1ee1c627322319c1a30537bb909b0bad48648573e9ecd7ca49a9c4de10525"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "AleKsanDerXs/create-6.0.10-obb-collision-npe-fix"
+tag = "v1.1.0"
