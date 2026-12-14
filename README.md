@@ -49,7 +49,7 @@ If you'd rather build the instance yourself:
 
 ## What's in the pack?!
 
-Around 66 mods, grouped by what they're for:
+Around 65 mods, grouped by what they're for:
 
 **Create and Create adjacent**
 
@@ -67,8 +67,7 @@ Simulated` · `Create: Power Grid` · `Create: Diesel Generators` · `Create Big
 
 **Performance and visuals**
 
-`Sodium` · `Iris Shaders` · `Entity Culling` · `ImmediatelyFast` · `BadOptimizations` · `Distant
-Horizons` (long-distance terrain) · `FerriteCore`
+`Sodium` · `Iris Shaders` · `Entity Culling` · `ImmediatelyFast` · `BadOptimizations` · `FerriteCore`
 
 **Maps and information**
 
@@ -81,6 +80,37 @@ Inventory` · `Ametrin API` · `Architectury API` · `Athena` · `bad packets` �
 `Geckolib` · `GlitchCore` · `Kotlin for Forge` · `MezzConfig` · `playerAnimator` · `Resourceful Lib` ·
 `Ritchie's Projectile Library` · `YUNG's API`
 
+## Distant Horizons (optional client mod — NOT in the pack)
+
+The **server** runs **Distant Horizons 3.4.1**, so it can pre-generate and stream distant LOD terrain
+to clients. DH is a **client-side rendering mod**, and it is deliberately **not** shipped in this pack
+— it causes rendering problems on some machines, so it's opt-in only.
+
+Players who don't install DH are completely unaffected: the server doesn't require it, and normal
+terrain renders exactly as before.
+
+### Installing it yourself
+
+1. Download **Distant Horizons 3.4.1** for **1.21.1 / NeoForge** — this exact build:
+
+       https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar
+
+   (Modrinth page: <https://modrinth.com/mod/distanthorizons/version/BoqqUsRP>)
+2. Drop the `.jar` into your instance's `mods/` folder. (It is not managed by the pack, so the
+   pre-launch sync will never add or remove it.)
+3. **Turn OFF the auto-updater**: in-game → DH settings → Advanced → Auto Updater.
+
+### The client version MUST match the server: 3.4.1
+
+The server only serves LODs to clients running the **same DH build**. A mismatch — most likely caused
+by the auto-updater pulling a newer build — makes you join and get **no distant terrain**, with the
+server logging `IncompatibleMessageInternalEvent`. Keep DH pinned at **3.4.1**.
+
+If your LODs break after a DH update, or the game reports `Client level loading failed`, quit the game
+and delete the per-server LOD store so DH rebuilds it:
+
+    <instance>/.minecraft/Distant_Horizons_server_data/<server name>/
+
 ## Tweaks
 Some changes have been made to encourage use of Create content. Here are the biggest differences from vanilla:
 
@@ -90,5 +120,8 @@ Some changes have been made to encourage use of Create content. Here are the big
 ## Troubleshooting
 - **Mods didn't update / something's missing**: just relaunch. The bootstrap re-reads `pack.toml` every
   launch.
-- **Out of memory or stuttering**: raise the instance's maximum memory or disable distant horizons.
+- **Out of memory or stuttering**: raise the instance's maximum memory, lower your render distance, or
+  uninstall Distant Horizons if you added it yourself.
+- **Added Distant Horizons and have no distant terrain / LODs**: your DH build doesn't match the
+  server's — see the Distant Horizons section above.
 - **Can't connect**: make sure you are on the whitelist.
