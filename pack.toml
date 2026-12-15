@@ -1,12 +1,12 @@
 name = "mo-craft-modpack"
 author = "Meows3s"
-version = "1.24.0"
+version = "1.25.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "86154f44afb92c9c488f7249f4d9ff707de1967a88535874d39faff932c3fb17"
+hash = "d6cff61b38e3ab4855edc2a7b9088082bc368768139a176088e230d3eef08871"
 
 [versions]
 minecraft = "1.21.1"

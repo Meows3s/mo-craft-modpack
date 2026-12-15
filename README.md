@@ -49,7 +49,7 @@ If you'd rather build the instance yourself:
 
 ## What's in the pack?!
 
-Around 65 mods, grouped by what they're for:
+Around 72 mods, grouped by what they're for:
 
 **Create and Create adjacent**
 
@@ -60,10 +60,16 @@ Simulated` · `Create: Power Grid` · `Create: Diesel Generators` · `Create Big
 
 **World generation**
 
-`Biomes O' Plenty` (+ Block Variants support) · `Even Better Nether` · `TerraBlender` · `Lithostitched`
-· YUNG's suite (`Better Caves`, `Desert Temples`, `Dungeons`, `End Island`, `Jungle Temples`,
-`Mineshafts`, `Nether Fortresses`, `Ocean Monuments`, `Strongholds`, `Witch Huts`, `Bridges`,
-`Cave Biomes`, `Extras`)
+`Biomes O' Plenty` (+ Block Variants support) · `Even Better Nether` · `BetterEnd: New Dawn` (+ `BCLib`,
+`WorldWeaver`, `WunderLib`) · `TerraBlender` · `Lithostitched` · YUNG's suite (`Better Caves`,
+`Desert Temples`, `Dungeons`, `Jungle Temples`, `Mineshafts`, `Nether Fortresses`, `Ocean Monuments`,
+`Strongholds`, `Witch Huts`, `Cave Biomes`, `Extras`)
+
+> **The End is BetterEnd's.** BetterEnd: New Dawn replaces the End's world generator and overhauls the
+> central island (pillars, exit portal, spawn platform, dragon fight). YUNG's Better End Island was
+> removed because it overhauls exactly the same central-island systems and the two cannot both apply.
+> The End was never generated before the switch, so nothing was lost — existing End chunks (if any
+> player already has them cached) just stay vanilla at the seam.
 
 **Performance and visuals**
 
