@@ -231,6 +231,11 @@ hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
+file = "mods/orecompatcreate.pw.toml"
+hash = "361ab1426af6a67f1bdb41ddb0c8750e5357ac5e3f6a3a35a841dc8749d929f6"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true

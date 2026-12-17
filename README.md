@@ -49,7 +49,7 @@ If you'd rather build the instance yourself:
 
 ## What's in the pack?!
 
-Around 73 mods, grouped by what they're for:
+Around 74 mods, grouped by what they're for:
 
 **Create and Create adjacent**
 
@@ -59,13 +59,22 @@ Simulated` · `Create: Power Grid` · `Create: Diesel Generators` · `Create Big
 `Create Jetpack` · `Create: Power Loader` · `Create Ore Excavation` · `Sable` (+ Sable Power Loader Compat)
 
 > **Ore Excavation is tuned server-side, not by the pack.** The survival world carries a datapack
-> (`world/datapacks/mo-ore-tuning/`) that overrides all 29 of the mod's vein + drilling recipes:
-> every vein is **infinite** (`finite: "never"`), **2x rarer** than shipped, and **hardened** — every
-> extraction costs lava plus the drill matching the ore's tier (iron `drill` + 250 mB for coal/copper/
-> iron/zinc/lapis/redstone/quartz/glowstone; `diamond_drill` + 500 mB for gold/emerald/nether gold;
-> `netherite_drill` + 1000 mB for diamond/hardened diamond/netherite) and runs ~3x faster than shipped.
-> The drill tiering is deliberately kept so no tier is dead weight. Veins are seed-derived (computed per
-> chunk, no blocks placed), so tuning changes need only a `/reload` and never a world regeneration.
+> (`world/datapacks/mo-ore-tuning/`) overriding all 49 vein + drilling recipes — the 29 the mod ships
+> plus the 10 Ore Compat injects (powah/Immersive Engineering ones stay inert behind their own
+> `neoforge:mod_loaded` conditions). Every vein is **infinite** (`finite: "never"`), **rarer** than
+> shipped, and **tiered-hardened**: iron `drill` + 250 mB lava (coal/copper/iron/zinc/lapis/redstone/
+> quartz/glowstone/gold), `diamond_drill` + 500 mB (emerald, nether gold, uranium), `netherite_drill` +
+> 1000 mB (diamond, hardened diamond, netherite, platinum), each ~3x faster than shipped. Diamond is
+> pinned at **256-chunk spacing** so there is at least one candidate per 256 chunks; common ores 192,
+> netherite 768, hardened diamond 512. Drill tiering is kept deliberately so no tier is dead weight.
+> Veins are seed-derived (per-chunk, no blocks placed), so retuning needs only a `/reload`, never a world
+> regeneration. `maxExtractorsPerVein = 16` lives in the world's
+> `config/createoreexcavation-server.toml` (NOT `world/serverconfig/`, whatever the mod's own comment
+> says). `world/datapacks/mo-recipe-fixes/` carries one 3-line fix for Create: Stones.
+>
+> **Two server-only mods are in `mc/mods` but deliberately NOT in this pack** (clients do not need
+> them): `create-stones-2.0.1.jar` (data-only jar, no code, no assets, so recipes sync from the server
+> like any other) — and, as before, Chunky/BlueMap/Distant Horizons/nether-scale/rapier-fix.
 
 **World generation**
 
