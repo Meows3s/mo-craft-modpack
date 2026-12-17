@@ -49,14 +49,23 @@ If you'd rather build the instance yourself:
 
 ## What's in the pack?!
 
-Around 72 mods, grouped by what they're for:
+Around 73 mods, grouped by what they're for:
 
 **Create and Create adjacent**
 
 `Create` · `Create Aeronautics` (+ Toolgun, Avionics) · `Create: Loconautics` · `Create Propulsion:
 Simulated` · `Create: Power Grid` · `Create: Diesel Generators` · `Create Big Cannons` · `Create Deco`
 · `Create: Lightworks` · `Create: Mobile Packages` · `Create: Proximity` · `Create: Sound of Steam` ·
-`Create Jetpack` · `Create: Power Loader` · `Sable` (+ Sable Power Loader Compat)
+`Create Jetpack` · `Create: Power Loader` · `Create Ore Excavation` · `Sable` (+ Sable Power Loader Compat)
+
+> **Ore Excavation is tuned server-side, not by the pack.** The survival world carries a datapack
+> (`world/datapacks/mo-ore-tuning/`) that overrides all 29 of the mod's vein + drilling recipes:
+> every vein is **infinite** (`finite: "never"`), **2x rarer** than shipped, and **hardened** — every
+> extraction costs lava plus the drill matching the ore's tier (iron `drill` + 250 mB for coal/copper/
+> iron/zinc/lapis/redstone/quartz/glowstone; `diamond_drill` + 500 mB for gold/emerald/nether gold;
+> `netherite_drill` + 1000 mB for diamond/hardened diamond/netherite) and runs ~3x faster than shipped.
+> The drill tiering is deliberately kept so no tier is dead weight. Veins are seed-derived (computed per
+> chunk, no blocks placed), so tuning changes need only a `/reload` and never a world regeneration.
 
 **World generation**
 
