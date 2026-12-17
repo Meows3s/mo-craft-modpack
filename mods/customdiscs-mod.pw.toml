@@ -1,0 +1,13 @@
+name = "Custom Discs"
+filename = "customdiscs-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3sTE0a54/versions/RxJlQhCw/customdiscs-1.2.0.jar"
+hash-format = "sha512"
+hash = "55e09d655a03fb66a333d63fcddf2663a39fcd47dd6727a8bf0d02af278f37cba4fdd30f1b57b223732ab740f0db875bb1f52b2d5f513891bd46d751135579f9"
+
+[update]
+[update.modrinth]
+mod-id = "3sTE0a54"
+version = "RxJlQhCw"

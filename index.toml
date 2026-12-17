@@ -156,6 +156,11 @@ hash = "446a3631f3fd84dfc49d79102149cc9ef42ae6bcdfd771ea6391b496db3649a2"
 metafile = true
 
 [[files]]
+file = "mods/customdiscs-mod.pw.toml"
+hash = "a4c791a83b8991d99568acb077e08edb67683f8bf829269f434bf6c07ae0f044"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
 metafile = true
