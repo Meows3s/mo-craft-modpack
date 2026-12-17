@@ -226,6 +226,11 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
+file = "mods/let-it-walk.pw.toml"
+hash = "b8679ea04016194cb0a2c944199b4b0aea4325c32b0f811f72e90e8896bbd345"
+metafile = true
+
+[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true

@@ -4,3 +4,9 @@
 .github/
 README.md
 docs/
+
+# Self-hosted mod jars. These are served by GitHub Pages as the download source
+# for the matching mods/*.pw.toml entries (mods that have no usable public host,
+# e.g. CurseForge-only), but they must NOT be indexed as pack files themselves -
+# that would duplicate the .pw.toml entries.
+self-hosted-mods/

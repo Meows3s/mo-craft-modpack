@@ -1,0 +1,13 @@
+name = "Let it Walk!"
+filename = "let_it_walk-1.0.0.jar"
+side = "both"
+
+# CurseForge-exclusive mod (curseforge.com/minecraft/mc-mods/let-it-walk), All Rights Reserved.
+# The jar is committed under self-hosted-mods/ (see .packwizignore) and served by GitHub Pages,
+# because there is no usable public download host and no CurseForge API key on the build box.
+# No [update] block on purpose: version bumps are manual - replace the jar in self-hosted-mods/,
+# update filename/hash here, and bump the pack version.
+[download]
+url = "https://meows3s.github.io/mo-craft-modpack/self-hosted-mods/let_it_walk-1.0.0.jar"
+hash-format = "sha256"
+hash = "37c83fa3f8b31148f5822a6719e25e92d27e755ad92aac8866d65b26e3009c61"
