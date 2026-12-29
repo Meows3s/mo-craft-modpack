@@ -1,0 +1,8 @@
+name = "Create: AeroPortals"
+filename = "aeroportals-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10356/676/aeroportals-1.21.1-1.4.1.jar"
+hash-format = "sha256"
+hash = "2e34f8d3a0ed7a3f88f05d91c82aef594fef86aaecf8c0d3969d5f226e1ade0d"

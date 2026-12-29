@@ -81,6 +81,11 @@ hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
 
 [[files]]
+file = "mods/create-aeroportals.pw.toml"
+hash = "b1ac18e4add9dd417f412af2dc082e40329d15db34da0ca92cb85c30c7526266"
+metafile = true
+
+[[files]]
 file = "mods/create-avionics.pw.toml"
 hash = "fd81f1cbb5764f7192ec97ddd6c24104cfd986627be8b862641ce2df92bac232"
 metafile = true
