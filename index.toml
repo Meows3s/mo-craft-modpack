@@ -61,6 +61,11 @@ hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
 metafile = true
 
 [[files]]
+file = "mods/convenient_augershafts.pw.toml"
+hash = "be4504dc383a60ddb3e64f6a61e8a455bebbe8bdf06b816aa343e2894d539966"
+metafile = true
+
+[[files]]
 file = "mods/create-6-0-10-obb-collision-npe-fix.pw.toml"
 hash = "463a0a24229ad29685419bc601e346100b791b37abbd1fb0208d4a1e215774e4"
 metafile = true
